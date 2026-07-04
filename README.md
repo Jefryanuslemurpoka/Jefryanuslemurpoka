@@ -2,7 +2,7 @@
 
 ![Banner](https://i.pinimg.com/736x/2c/1b/26/2c1b26bb4b8f4935869a385cf23899ef.jpg)
 
-💻 **IT DevOps Engineer** at [PT PURI DIGITAL OUTPUT](#)  
+💻 **IT DevOps Engineer** at [PT PURI DIGITAL OUTPUT](#) and [OCTORA GROUP](#)  
 🌍 Passionate about automation, system scalability, and crafting digital solutions that make an impact.
 
 ---
